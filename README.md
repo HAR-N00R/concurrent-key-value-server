@@ -1,5 +1,5 @@
 # Concurrent Key-Value Server
-[![Build and Test](https://github.com/HAR-N00R/Key_Value_Store/actions/workflows/ci.yml/badge.svg)](https://github.com/HAR-N00R/Key_Value_Store/actions/workflows/ci.yml)
+[![Build and Test](https://github.com/HAR-N00R/concurrent-key-value-server/actions/workflows/ci.yml/badge.svg)](https://github.com/HAR-N00R/concurrent-key-value-server/actions/workflows/ci.yml)
 
 A persistent key-value server written in C++20.
 
@@ -170,7 +170,7 @@ The current test suite contains six CTest test groups.
 ## Project Structure
 
 ```text
-Key_Value_Store/
+concurrent-key-value-server/
 ├── CMakeLists.txt
 ├── README.md
 │
